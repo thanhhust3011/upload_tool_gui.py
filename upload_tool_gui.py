@@ -352,7 +352,7 @@ class UploadToolApp:
                     success += 1
                 except Exception as e:
                     self._append_log(f"❌ [{i+1:>3}/{total}] STT {task['stt']:>4}: {e}", "ERROR")
-                    failed += 1
+                    failed += 1 
 
             self.progress["value"] = 100
             self._append_log(f"\n📊 Kết quả: ✅ {success} thành công  |  ❌ {failed} lỗi", "ACCENT")
